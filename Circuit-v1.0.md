@@ -3,7 +3,7 @@
 - Change Joybus DAT connection (edge connector pin 21)
 - Connect all VCC/GND in edge connector.
 
-![Kairo_v1 0](https://user-images.githubusercontent.com/19349443/210826305-6a2c3ff3-aa8f-4ae0-b6a7-b6e6d57db137.svg)
+<img src="https://user-images.githubusercontent.com/19349443/210828875-034eb97a-b089-4d05-ae92-9c9742888fee.svg" alt="Kairo_v1 0" style="background-color: lightgray;">
 
 # Note
 - Joybus CLKには仕方ないのでFT232HのACBUS8から7.5MHzを与える
