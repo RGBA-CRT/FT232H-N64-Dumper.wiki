@@ -1,9 +1,9 @@
-# v1.0
+# Upgrade from v0.0
 - Change Joybus CLK connection (edge connector pin 19)
 - Change Joybus DAT connection (edge connector pin 21)
 - Connect all VCC/GND in edge connector.
 
-<img src="https://user-images.githubusercontent.com/19349443/210828875-034eb97a-b089-4d05-ae92-9c9742888fee.svg" alt="Kairo_v1 0" style="background-color: lightgray;">
+![Kairo_v1 0](https://user-images.githubusercontent.com/19349443/210834283-783f9d30-9be5-4cfd-b3d3-d63a52b4a0fe.png)
 
 # Note
 - Joybus CLKには仕方ないのでFT232HのACBUS8から7.5MHzを与える
