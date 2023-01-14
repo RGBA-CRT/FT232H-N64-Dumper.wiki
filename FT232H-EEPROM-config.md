@@ -1,4 +1,10 @@
+FT232HのEEPROMの設定方法
+
 # 手順
+1. FT_Progを用意する
+2. config_FT232H.xmlをFT232Hに書き込む
+
+# 詳細手順
 1. install FT_Prog from FTDI website.
 1. Scan device
   - ![image](https://user-images.githubusercontent.com/19349443/210836397-bf4b9d6c-b529-4cc2-91b8-d6b3e60722e0.png)
