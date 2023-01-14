@@ -1,4 +1,8 @@
-FT232HのEEPROMの設定方法
+FT232HのEEPROMの設定をする
+
+やっていることは
+- D2XXモードにする
+- ACBus8から7.5MHzを出力する（EEPROM用）
 
 # 手順
 1. FT_Progを用意する
