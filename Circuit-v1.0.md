@@ -21,8 +21,8 @@ EEPROMセーブデータ対応が不要であれば省略可能。
 省略する場合は以下のパーツ不要  
 - S_DAT～Joybus-UART-TX, RXの配線
 - Joybus-UARTのダイオード
-- SDAT_PUの抵抗2.2KΩ
-- Joybus CLK～CLKまでの配線
+- SDAT_PUの抵抗(2.2KΩ)
+- Joybus CLK～エッジコネクタCLK(pin19)までの配線
 - 74HC74（1/4分周器）
 
 # Note
